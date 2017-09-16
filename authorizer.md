@@ -3,8 +3,6 @@ Authorizer-Component
 
 The `AuthorizerComponent` allows us to create easy authorization. You have to be familiar with the ControllerAuthorization from CakePHP. For more info see [The CookBook](http://book.cakephp.org/3.0/en/controllers/components/authentication.html#authorization)
 
-[doc_toc]
-
 Loading
 --------
 
