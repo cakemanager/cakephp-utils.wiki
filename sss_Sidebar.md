@@ -1,1 +1,1 @@
-lkhlh
+* [Installation](https://github.com/cakemanager/cakephp-utils/wiki/Installation)
