@@ -183,7 +183,7 @@ Validation
 -----
 You can validated uploaded files using Mime Type.
 
-    $validator
+        $validator
         ->add('avatar', 'file', [
             'avatar' => [
                 'rule' => [
@@ -197,5 +197,4 @@ You can validated uploaded files using Mime Type.
                 ],
                 'message'	=> __('You are not allow to upload this file')
             ]
-        ])
-        ->allowEmpty('avatar');
+        ]);
