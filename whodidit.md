@@ -6,6 +6,8 @@ The WhoDidIt-Behavior can be used to know who created, and who modified a specif
 Loading
 -------
 
+Make sure that the GlobalAuth component is loaded before using this behavior otherwise it will save NULL values to the created_by and modified_by fields. 
+
 You can load the behavior by the follwing code:
 
     public function initialize(array $config) {
